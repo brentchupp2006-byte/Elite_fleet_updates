@@ -1,0 +1,8 @@
+{
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.3.apk",
+  "sha256": "8c5539acc2854fc0779553b8faa80cf6ddf86590250210ff409f70f5d75071c7",
+  "releaseNotes": "Elite Fleet 1.0.3",
+  "minSupported": 2
+}
