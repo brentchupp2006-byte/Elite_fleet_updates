@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "apkUrl": "https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.4.apk",
-  "sha256": "a6171f865aba03e6cff8edf9289b74a03ccc1c43958efdccadfcc2cfd4351946",
-  "releaseNotes": "Elite Fleet 1.0.4 - test: Concrete Tools section, admin drag-to-reorder",
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "apkUrl": "https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.5.apk",
+  "sha256": "bc125022433888278987d64233c274d593fe96159982ee7629cf674857d9f52a",
+  "releaseNotes": "Elite Fleet 1.0.5 - in-app install fix, removed drag handles, removed Concrete Saws, Vibrastrikes, and Engine Hand Tools sections",
   "minSupported": 2
 }
