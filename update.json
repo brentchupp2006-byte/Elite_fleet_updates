@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.3.apk",
-  "sha256": "8c5539acc2854fc0779553b8faa80cf6ddf86590250210ff409f70f5d75071c7",
-  "releaseNotes": "Elite Fleet 1.0.3",
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.4.apk",
+  "sha256": "a6171f865aba03e6cff8edf9289b74a03ccc1c43958efdccadfcc2cfd4351946",
+  "releaseNotes": "Elite Fleet 1.0.4 - test: Concrete Tools section, admin drag-to-reorder",
   "minSupported": 2
 }
