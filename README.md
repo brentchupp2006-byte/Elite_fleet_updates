@@ -3,7 +3,8 @@
 Public update files for the Elite Fleet sideload app.
 
 - Manifest: `update.json`
-- Direct download for 1.0.8: https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.8.apk
+- Direct download for 1.0.9: https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.9.apk
+- Previous 1.0.8: https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.8.apk
 - Previous 1.0.7: https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.7.apk
 - Previous 1.0.6: https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.6.apk
 - Previous 1.0.5: https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.5.apk
