@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "apkUrl": "https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.6.apk",
-  "sha256": "9d7bffabb1bfb3a7cf8cfbe3ef53ae67c1cd1c9db60aae385d7946c9ad9c2f3f",
-  "releaseNotes": "Elite Fleet 1.0.6 - camera capture fix so Take photo keeps the picture",
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "apkUrl": "https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.7.apk",
+  "sha256": "93192b9f5d674d544113e7dcb7803a132259f50f5e0f086c23c41dec160bad61",
+  "releaseNotes": "Elite Fleet 1.0.7 - shared cloud sync of reports and photos across phones",
   "minSupported": 2
 }
