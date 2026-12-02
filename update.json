@@ -1,9 +1,1 @@
-{
-  "versionCode": 10,
-  "versionName": "1.0.9",
-  "apkUrl": "https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.9.apk",
-  "sha256": "6afa63d9f5782a2c29e1086911d69d4c1820611c1bb66970013053fc383f205e",
-  "size": 17830357,
-  "releaseNotes": "One-time upload of all reports and photos already saved on each phone, so everyone sees everything. Keeps the 1.0.8 placeholder removal.",
-  "minSupported": 2
-}
+{"versionCode":11,"versionName":"1.0.10","apkUrl":"https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.10.apk","sha256":"3f70451ddfa4396bc4078eed22f5fde40e40d2f9ecd74c28f4834837c773e8cc","size":17846749,"releaseNotes":"Unit cover photos already saved on a phone now upload and show on the other phones. A stock image cannot replace a real cover. Installing this update does not clear reports, repairs, or photos.","minSupported":2}
