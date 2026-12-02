@@ -1,8 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "apkUrl": "https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.7.apk",
-  "sha256": "93192b9f5d674d544113e7dcb7803a132259f50f5e0f086c23c41dec160bad61",
-  "releaseNotes": "Elite Fleet 1.0.7 - shared cloud sync of reports and photos across phones",
+  "versionCode": 9,
+  "versionName": "1.0.8",
+  "apkUrl": "https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.8.apk",
+  "sha256": "16030278f99a4ba50ed892a5d4d0d6388f05d71aa6b7619e2b0be0ad6e9619b0",
+  "size": 17830357,
+  "releaseNotes": "Removes the three placeholder test units (Concrete Mixer, Power Trowel, Plate Compactor) and their stock photo from the Concrete section. Real units, reports, and photos are unchanged.",
   "minSupported": 2
 }
