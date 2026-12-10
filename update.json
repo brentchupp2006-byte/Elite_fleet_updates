@@ -1,1 +1,9 @@
-{"versionCode":11,"versionName":"1.0.10","apkUrl":"https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.10.apk","sha256":"3f70451ddfa4396bc4078eed22f5fde40e40d2f9ecd74c28f4834837c773e8cc","size":17846749,"releaseNotes":"Unit cover photos already saved on a phone now upload and show on the other phones. A stock image cannot replace a real cover. Installing this update does not clear reports, repairs, or photos.","minSupported":2}
+{
+  "versionCode": 12,
+  "versionName": "1.0.11",
+  "apkUrl": "https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.11.apk",
+  "sha256": "80072015e978a7616e86366a9b3034c0365b9c44be4293799dcf6c3e66604d9e",
+  "size": 17846749,
+  "releaseNotes": "Equipment descriptions can be edited on the phone and sync to the other phones. The newest edit wins. Sync keeps running when the app returns from the background, and a stuck photo no longer blocks those edits.",
+  "minSupported": 2
+}
