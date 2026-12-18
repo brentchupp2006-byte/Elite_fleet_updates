@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "1.0.11",
-  "apkUrl": "https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.11.apk",
-  "sha256": "80072015e978a7616e86366a9b3034c0365b9c44be4293799dcf6c3e66604d9e",
+  "versionCode": 13,
+  "versionName": "1.0.12",
+  "apkUrl": "https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.12.apk",
+  "sha256": "0f326e59168c5309d63d69b798ad9ca54a095874e3bdf2860832c4bc01e57a0b",
   "size": 17846749,
-  "releaseNotes": "Equipment descriptions can be edited on the phone and sync to the other phones. The newest edit wins. Sync keeps running when the app returns from the background, and a stuck photo no longer blocks those edits.",
+  "releaseNotes": "Reports that were stuck on Sending upload again, and a failed upload shows an error you can tap to retry. The description Save button turns on as soon as the text changes. Other phones get a notification when someone else files a report, photo, or change.",
   "minSupported": 2
 }
