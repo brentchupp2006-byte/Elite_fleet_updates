@@ -1,9 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "1.0.14",
-  "apkUrl": "https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.14.apk",
-  "sha256": "c4ad0f0407a12ba5777cda3fe6c9acf0547a40dd0701c129abc88937ab3c3388",
-  "size": 17863129,
-  "releaseNotes": "The refused upload was the edit log, not the report. Mark fixed now says what is missing, and a failed send names the item and the error code.",
+  "versionCode": 16,
+  "versionName": "1.0.15",
+  "apkUrl": "https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.15.apk",
+  "sha256": "7dbd0a7d0aeacdae05a79ad96c246152df5fdf8e9136fa95f3fbe814809fcfcc",
+  "size": 17863133,
+  "releaseNotes": "Keyboard no longer covers Save, search, or the repair form. Failed photos stay in the retry banner. Repairs can be edited or hidden. Tapping a notification opens that unit.",
   "minSupported": 2
 }
