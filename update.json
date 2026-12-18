@@ -1,9 +1,9 @@
 {
-  "versionCode": 13,
-  "versionName": "1.0.12",
-  "apkUrl": "https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.12.apk",
-  "sha256": "0f326e59168c5309d63d69b798ad9ca54a095874e3bdf2860832c4bc01e57a0b",
+  "versionCode": 14,
+  "versionName": "1.0.13",
+  "apkUrl": "https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.13.apk",
+  "sha256": "0398af620c6e0064e985b8a6bd9ec5c2653c6a86a2ccea89ddd5bd2bdc04d51d",
   "size": 17846749,
-  "releaseNotes": "Reports that were stuck on Sending upload again, and a failed upload shows an error you can tap to retry. The description Save button turns on as soon as the text changes. Other phones get a notification when someone else files a report, photo, or change.",
+  "releaseNotes": "Stops repeat notifications for fleet history already on the phone. Sends queued reports even when a photo cannot upload, and retries a refused upload with a fresh sign-in.",
   "minSupported": 2
 }
