@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "1.0.13",
-  "apkUrl": "https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.13.apk",
-  "sha256": "0398af620c6e0064e985b8a6bd9ec5c2653c6a86a2ccea89ddd5bd2bdc04d51d",
-  "size": 17846749,
-  "releaseNotes": "Stops repeat notifications for fleet history already on the phone. Sends queued reports even when a photo cannot upload, and retries a refused upload with a fresh sign-in.",
+  "versionCode": 15,
+  "versionName": "1.0.14",
+  "apkUrl": "https://raw.githubusercontent.com/brentchupp2006-byte/Elite_fleet_updates/main/apk/elite-fleet-1.0.14.apk",
+  "sha256": "c4ad0f0407a12ba5777cda3fe6c9acf0547a40dd0701c129abc88937ab3c3388",
+  "size": 17863129,
+  "releaseNotes": "The refused upload was the edit log, not the report. Mark fixed now says what is missing, and a failed send names the item and the error code.",
   "minSupported": 2
 }
